@@ -17,14 +17,7 @@ I'm an MCA graduate passionate about software development and building web appli
 - Student Management System
 - Blog Management System
 - Shopping Cart Application
-- WordPress Website
-
-🌱 Currently Learning
-
-- Advanced C#
-- ASP.NET Core Web API
-- SQL Queries
-- Git and GitHub
+  
 
 🎯 My Goal
 
